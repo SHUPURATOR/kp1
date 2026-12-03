@@ -7,7 +7,7 @@
 
 void fill_console(double** matrix, int rows, int cols)
 {
-    puts("Введите элементы по строкам. Дробная часть через точку.");
+    puts("Введите элементы по строкам. Дробная часть через запятую.");
     for (int i = 0; i < rows; i++)
         for (int j = 0; j < cols; j++)
             scanf("%lf", *(matrix + i) + j);
