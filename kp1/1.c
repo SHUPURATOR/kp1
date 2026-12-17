@@ -31,7 +31,7 @@ void print_matrix(double** matrix, int rows, int cols)
     for (int i = 0; i < rows; i++)
     {
         for (int j = 0; j < cols; j++)
-            printf("%9.2f", *(*(matrix + i) + j));
+            printf("%9.2f", matrix[i][j]);
         printf("\n");
     }
 }
