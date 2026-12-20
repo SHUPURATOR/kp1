@@ -121,7 +121,7 @@ int main()
     }
     return 0;
 }
-// Ввод элементов с консоли 
+//с консоли 
 int fill_console(double** matrix, int rows, int cols)
 {
     int count = 0;   
@@ -132,7 +132,7 @@ int fill_console(double** matrix, int rows, int cols)
             count += scanf("%lf", *(matrix + i) + j);  
     return count;
 }
-// Заполнение массива случайными числами 
+//случайными числами 
 int fill_random(double** matrix, int rows, int cols)
 {
     double low, high;   
@@ -149,7 +149,7 @@ int fill_random(double** matrix, int rows, int cols)
         }
     return count;
 }
-//вывод
+// вывод
 int print_matrix(double** matrix, int rows, int cols)
 {
     int count = 0;   
@@ -165,15 +165,13 @@ int print_matrix(double** matrix, int rows, int cols)
     }
     return count;
 }
-// Подсчёт пар равных элементов по всему массиву
+// пары равных элементов по всему массиву
 int count_pairs(double** matrix, int rows, int cols, double* pair_value)
 {
     int pairs = 0;               
     int total = rows * cols;      
-    double* flat = *matrix;      
+    double* flat = *matrix;     
 
-    // p и q - номера двух сравниваемых элементов; q > p, чтобы каждую пару проверить один раз;
-    // условие pairs < 2 прекращает перебор, когда ответ уже известен
     for (int p = 0; p < total - 1 && pairs < 2; p++)
         for (int q = p + 1; q < total && pairs < 2; q++)
             if (*(flat + p) == *(flat + q))
@@ -184,9 +182,7 @@ int count_pairs(double** matrix, int rows, int cols, double* pair_value)
     return pairs;
 }
 
-// Проверка чередования знаков в строке.
-// row - указатель на первый элемент строки, cols - число элементов.
-// Возвращает 1, если знаки соседних элементов чередуются, иначе 0.
+// чередования знаков в строке
 int alt(double* row, int cols)
 {
     int result = 1;
