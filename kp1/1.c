@@ -78,7 +78,7 @@ void show_results(double** matrix, int rows, int cols)
     puts(found ? "." : " нет.");
 }
 int main()
-{англанлналанлнл
+{
     setlocale(LC_ALL, "RUS");
     srand((unsigned int)time(NULL));
 
